@@ -39,7 +39,6 @@ main.flex{
     background-color: rgb(39, 39, 253);
     border-radius: 10px;
     cursor:pointer;
-    transition: 0.1s;
     text-align: center;
     font-size: 25px;
     font-weight: 600;
