@@ -1,0 +1,19 @@
+let calculate = () =>{
+  let weight = document.getElementById("weight").value;
+  let height = document.getElementById("height").value;
+  let bmi = weight /(height*height);
+
+  if(bmi < 18.5){
+    document.getElementById("result").textContent = "ჭამე რამე, მოკვდები";
+  }else if(bmi >=18.5 && bmi<24.9){
+    document.getElementById("result").textContent = "Normal";
+  }else if(bmi>=25 && bmi<29.9){
+    document.getElementById("result").textContent = "Overweight";
+  }else if(bmi>=30 && bmi<34.9){
+    document.getElementById("result").textContent = "Obese";
+  }else{
+    document.getElementById("result").textContent = "Extremely obese";
+  }
+}
+
+document.getElementById("calculate").addEventListener("click", calculate);

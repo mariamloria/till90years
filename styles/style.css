@@ -12,7 +12,11 @@
 }
 main{
     height: 100vh;
-    background-color: rgb(149, 238, 238);
+    background-image: url(../assets/img/man-measuring-wall-with-measuring-tape.jpg);
+    background-size:100%;
+    background-repeat: no-repeat;
+
+
 }
 main.flex{
     justify-content: center;
@@ -26,6 +30,8 @@ main.flex{
     margin-bottom: 15px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: blue;
+    font-size: 25px;
+    font-weight: 500;
 }
 
 .btn{
@@ -33,17 +39,54 @@ main.flex{
     background-color: rgb(39, 39, 253);
     border-radius: 10px;
     cursor:pointer;
-    transition: 0.2s;
+    transition: 0.1s;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
 }
 .btn:hover{
-    background-color: rgb(72, 72, 255);
+    background-color: rgb(113, 113, 255);
     
+}
+.output{
+    font-size: 25px;
+    font-weight: 600;
+    margin-top: 10px;
+
 }
 input{
     outline: none;
     width: 220px;
-    border: 1px solid white;
+    border: 1px solid rgb(33, 188, 250);
     border-radius: 5px;
     height: 30px;
     font-size: 20px;
+    margin-bottom: 10px;
+}
+.bmi{
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 25px;
+    font-weight: 600;
+}
+.seconddiv{
+    margin-left: 100px;
+}
+.firstdiv{
+    width: 350px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    padding: 20px;
+}
+.seconddiv{
+    width: 500px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    padding: 20px;
+}
+.result{
+    font-size: 25px;
+    font-weight: 600;
+    color: rgb(39, 39, 253);
+    margin-top: 10px;
 }

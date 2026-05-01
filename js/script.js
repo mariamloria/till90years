@@ -5,9 +5,6 @@ let calculate = () =>{
         document.getElementById("day").textContent=years*365;
         document.getElementById("week").textContent = years*52;
         document.getElementById("months").textContent = years*12;
-        
-
-
     }else{
         let left = document.getElementById("left").textContent="You should be dead 😒"
         console.log(left);

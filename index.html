@@ -11,17 +11,32 @@
 <body>
     <header></header>
     <main class="flex">
-        <div>
+        <div class="firstdiv">
             <p class="text">გთხოვთ ჩაწეროთ თქვენი ასაკი:</p>
             <div class="flex cont">
                 <input type="number" id="age">
                 <p class="btn" id="btn">OK</p>
             </div>
-            <p class="output" id="left"><span id="day">x</span> დღე <span id="week">x</span> კვირა <span id="months">x</span> თვე</p>
+            <p class="output" id="left"><span id="day">x</span> დღე, <span id="week">x</span> კვირა, <span id="months">x</span> თვე.</p>
         </div>
-
+        <div class="seconddiv">
+            <p class="bmi">BMI index</p>
+            <div class="flex">
+                <div>
+                    <p class="bmi" id="height">Height(m)</p>
+                    <input type="number">
+                </div>
+                <div>
+                    <p class="bmi" id="weight">Weight(kg)</p>
+                    <input type="number">
+                </div>
+            </div>
+            <p class="btn" id="calculate">calculate</p>
+            <p class="result">Your BMI is: <span id="result"></span></p>
+        </div>
     </main>
     <footer></footer>
+    <script src="js/bmi.js"></script>
     <script src="js/script.js"></script>
 </body>
 
